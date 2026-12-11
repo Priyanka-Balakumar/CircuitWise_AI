@@ -1389,9 +1389,9 @@ A formal open-source license can be added before public distribution.
 
 # 🔗 References
 
-* IBM BOB Documentation: [IBM BOB Documentation]([https://bob.ibm.com](https://bob.ibm.com/docs/ide))
-* IBM BOB AI Coding Agent: [IBM AI Coding Agent]([https://www.ibm.com/products/ai-coding-agent.com](https://www.ibm.com/products/ai-coding-agent))
-* UN Sustainable Development Goals: [United Nations Sustainable Development Goals]([https://sdgs.un.org/goals?utm_source=chatgpt.com](https://sdgs.un.org/goals))
+* IBM BOB Documentation: [IBM BOB Documentation](https://bob.ibm.com/docs/ide)
+* IBM BOB AI Coding Agent: [IBM AI Coding Agent](https://www.ibm.com/products/ai-coding-agent)
+* UN Sustainable Development Goals: [United Nations Sustainable Development Goals](https://sdgs.un.org/goals)
 
 ---
 
